@@ -1,0 +1,624 @@
+{
+  "period": {
+    "start": "2026-09-07",
+    "end": "2026-12-05"
+  },
+  "results": [
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.288467+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "pm2_5",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "pm2_5"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.20313262939453125
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "pm2_5"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "pm2_5": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 673,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.358048+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "pm10",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "pm10"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.3509521484375
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "pm10"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "pm10": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 677,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.376561+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "carbon_dioxide",
+      "request_status": "returned",
+      "unit": "ppm",
+      "available_variables": [
+        "carbon_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.21910667419433594
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "carbon_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "carbon_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 103,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.380533+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "carbon_monoxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "carbon_monoxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.34034252166748047
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "carbon_monoxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "carbon_monoxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 614,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.474408+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "nitrogen_dioxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "nitrogen_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.21791458129882812
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "nitrogen_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "nitrogen_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 495,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.502090+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "sulphur_dioxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "sulphur_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.22172927856445312
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "sulphur_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "sulphur_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 472,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.549085+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "ozone",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "ozone"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.3591775894165039
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "ozone"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "ozone": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 392,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:58.116951+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "ammonia",
+      "request_status": "all_missing",
+      "unit": "μg/m³",
+      "available_variables": [
+        "ammonia"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.13315677642822266
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "ammonia"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "ammonia": 2160
+      },
+      "missing_count": 2160,
+      "missing_percentage": 100.0,
+      "unique_count": 0,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:58.252508+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "dust",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "dust"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.24652481079101562
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "dust"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "dust": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 58,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:58.366361+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "aerosol_optical_depth",
+      "request_status": "returned",
+      "unit": "",
+      "available_variables": [
+        "aerosol_optical_depth"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.25904178619384766
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "aerosol_optical_depth"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "aerosol_optical_depth": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 125,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:58.388741+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "methane",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "methane"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.2599954605102539
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "methane"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "methane": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 381,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:58.439148+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "nitrogen_monoxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "nitrogen_monoxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.20742416381835938
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "nitrogen_monoxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "nitrogen_monoxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 87,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:58.455419+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "european_aqi",
+      "request_status": "returned",
+      "unit": "EAQI",
+      "available_variables": [
+        "european_aqi"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 1.0067224502563477
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "european_aqi"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "european_aqi": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 314,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:58.524964+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "us_aqi",
+      "request_status": "returned",
+      "unit": "USAQI",
+      "available_variables": [
+        "us_aqi"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 1.9576549530029297
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "us_aqi"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "us_aqi": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 244,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    }
+  ]
+}
