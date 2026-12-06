@@ -1,0 +1,492 @@
+{
+  "period": {
+    "start": "2026-09-07",
+    "end": "2026-12-05"
+  },
+  "results": [
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.664869+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "temperature_2m",
+      "request_status": "returned",
+      "unit": "°C",
+      "available_variables": [
+        "temperature_2m"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.08094310760498047
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "temperature_2m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "temperature_2m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 168,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.669535+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "relative_humidity_2m",
+      "request_status": "returned",
+      "unit": "%",
+      "available_variables": [
+        "relative_humidity_2m"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.17178058624267578
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "relative_humidity_2m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "relative_humidity_2m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 86,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.478944+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "surface_pressure",
+      "request_status": "returned",
+      "unit": "hPa",
+      "available_variables": [
+        "surface_pressure"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.1672506332397461
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "surface_pressure"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "surface_pressure": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 130,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.532587+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "wind_speed_10m",
+      "request_status": "returned",
+      "unit": "km/h",
+      "available_variables": [
+        "wind_speed_10m"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.19085407257080078
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "wind_speed_10m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "wind_speed_10m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 169,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.547331+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "wind_direction_10m",
+      "request_status": "returned",
+      "unit": "°",
+      "available_variables": [
+        "wind_direction_10m"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.14197826385498047
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "wind_direction_10m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "wind_direction_10m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 339,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.592835+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "wind_gusts_10m",
+      "request_status": "returned",
+      "unit": "km/h",
+      "available_variables": [
+        "wind_gusts_10m"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.15103816986083984
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "wind_gusts_10m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "wind_gusts_10m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 120,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.613296+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "precipitation",
+      "request_status": "returned",
+      "unit": "mm",
+      "available_variables": [
+        "precipitation"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.13744831085205078
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "precipitation"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "precipitation": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 29,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.686457+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "rain",
+      "request_status": "returned",
+      "unit": "mm",
+      "available_variables": [
+        "rain"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.24902820587158203
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "rain"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "rain": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 15,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.700103+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "cloud_cover",
+      "request_status": "returned",
+      "unit": "%",
+      "available_variables": [
+        "cloud_cover"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.10514259338378906
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "cloud_cover"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "cloud_cover": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 100,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.714530+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "shortwave_radiation",
+      "request_status": "returned",
+      "unit": "W/m²",
+      "available_variables": [
+        "shortwave_radiation"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.07176399230957031
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "shortwave_radiation"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "shortwave_radiation": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 565,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.276209+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "boundary_layer_height",
+      "request_status": "returned",
+      "unit": "m",
+      "available_variables": [
+        "boundary_layer_height"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.09822845458984375
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "boundary_layer_height"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "boundary_layer_height": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 409,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    }
+  ]
+}
