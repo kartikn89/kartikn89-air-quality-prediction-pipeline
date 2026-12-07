@@ -1,7 +1,16 @@
 import unittest
 from datetime import date
 
-from src.pm25_forecast.feature_discovery import APIError, historical_window, profile_payload, request_json, discover, LOCATIONS, AIR_VARIABLES, WEATHER_VARIABLES
+from pm25_forecast.feature_discovery import (
+    AIR_VARIABLES,
+    LOCATIONS,
+    WEATHER_VARIABLES,
+    APIError,
+    discover,
+    historical_window,
+    profile_payload,
+    request_json,
+)
 
 
 class FeatureDiscoveryTests(unittest.TestCase):
