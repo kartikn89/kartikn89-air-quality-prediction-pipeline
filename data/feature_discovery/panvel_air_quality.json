@@ -1,0 +1,624 @@
+{
+  "period": {
+    "start": "2026-09-07",
+    "end": "2026-12-05"
+  },
+  "results": [
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.205644+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "pm2_5",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "pm2_5"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.24700164794921875
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "pm2_5"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "pm2_5": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 706,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.212122+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "pm10",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "pm10"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.4194974899291992
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "pm10"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "pm10": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 693,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.228440+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "carbon_dioxide",
+      "request_status": "returned",
+      "unit": "ppm",
+      "available_variables": [
+        "carbon_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.3401041030883789
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "carbon_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "carbon_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 121,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.268564+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "carbon_monoxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "carbon_monoxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.22900104522705078
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "carbon_monoxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "carbon_monoxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 787,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.283842+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "nitrogen_dioxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "nitrogen_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.27632713317871094
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "nitrogen_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "nitrogen_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 523,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.324860+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "sulphur_dioxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "sulphur_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.4564523696899414
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "sulphur_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "sulphur_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 435,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.701997+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "ozone",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "ozone"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.3502368927001953
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "ozone"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "ozone": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 261,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.992695+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "ammonia",
+      "request_status": "all_missing",
+      "unit": "μg/m³",
+      "available_variables": [
+        "ammonia"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.16200542449951172
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "ammonia"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "ammonia": 2160
+      },
+      "missing_count": 2160,
+      "missing_percentage": 100.0,
+      "unique_count": 0,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:01.201898+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "dust",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "dust"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.34427642822265625
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "dust"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "dust": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 56,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:01.220360+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "aerosol_optical_depth",
+      "request_status": "returned",
+      "unit": "",
+      "available_variables": [
+        "aerosol_optical_depth"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.25081634521484375
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "aerosol_optical_depth"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "aerosol_optical_depth": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 120,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:01.258893+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "methane",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "methane"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.21791458129882812
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "methane"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "methane": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 421,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:01.278013+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "nitrogen_monoxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "nitrogen_monoxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.23448467254638672
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "nitrogen_monoxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "nitrogen_monoxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 84,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:01.289272+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "european_aqi",
+      "request_status": "returned",
+      "unit": "EAQI",
+      "available_variables": [
+        "european_aqi"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 1.3991594314575195
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "european_aqi"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "european_aqi": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 161,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:01.368085+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "us_aqi",
+      "request_status": "returned",
+      "unit": "USAQI",
+      "available_variables": [
+        "us_aqi"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 1.7600059509277344
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "us_aqi"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "us_aqi": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 187,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    }
+  ]
+}

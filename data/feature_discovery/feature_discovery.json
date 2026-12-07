@@ -1,0 +1,3308 @@
+{
+  "period": {
+    "start": "2026-09-07",
+    "end": "2026-12-05"
+  },
+  "results": [
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.413344+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "pm2_5",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "pm2_5"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.21207332611083984
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "pm2_5"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "pm2_5": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 673,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.413758+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "pm10",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "pm10"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.2856254577636719
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "pm10"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "pm10": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 677,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.414051+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "carbon_dioxide",
+      "request_status": "returned",
+      "unit": "ppm",
+      "available_variables": [
+        "carbon_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.2865791320800781
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "carbon_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "carbon_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 95,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.414318+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "carbon_monoxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "carbon_monoxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.2574920654296875
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "carbon_monoxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "carbon_monoxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 756,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.414726+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "nitrogen_dioxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "nitrogen_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.25904178619384766
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "nitrogen_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "nitrogen_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 495,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.423375+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "sulphur_dioxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "sulphur_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.24056434631347656
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "sulphur_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "sulphur_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 472,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.471235+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "ozone",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "ozone"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.25856494903564453
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "ozone"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "ozone": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 392,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.490320+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "ammonia",
+      "request_status": "all_missing",
+      "unit": "μg/m³",
+      "available_variables": [
+        "ammonia"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.13828277587890625
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "ammonia"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "ammonia": 2160
+      },
+      "missing_count": 2160,
+      "missing_percentage": 100.0,
+      "unique_count": 0,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.476363+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "dust",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "dust"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.21576881408691406
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "dust"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "dust": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 58,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.498748+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "aerosol_optical_depth",
+      "request_status": "returned",
+      "unit": "",
+      "available_variables": [
+        "aerosol_optical_depth"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.24235248565673828
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "aerosol_optical_depth"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "aerosol_optical_depth": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 125,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.593711+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "methane",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "methane"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.3389120101928711
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "methane"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "methane": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 654,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.630990+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "nitrogen_monoxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "nitrogen_monoxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.24056434631347656
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "nitrogen_monoxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "nitrogen_monoxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 87,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.641821+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "european_aqi",
+      "request_status": "returned",
+      "unit": "EAQI",
+      "available_variables": [
+        "european_aqi"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.9769201278686523
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "european_aqi"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "european_aqi": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 314,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.661152+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "us_aqi",
+      "request_status": "returned",
+      "unit": "USAQI",
+      "available_variables": [
+        "us_aqi"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 1.607060432434082
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "us_aqi"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "us_aqi": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 244,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.664869+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "temperature_2m",
+      "request_status": "returned",
+      "unit": "°C",
+      "available_variables": [
+        "temperature_2m"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.08094310760498047
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "temperature_2m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "temperature_2m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 168,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.669535+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "relative_humidity_2m",
+      "request_status": "returned",
+      "unit": "%",
+      "available_variables": [
+        "relative_humidity_2m"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.17178058624267578
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "relative_humidity_2m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "relative_humidity_2m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 86,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.478944+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "surface_pressure",
+      "request_status": "returned",
+      "unit": "hPa",
+      "available_variables": [
+        "surface_pressure"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.1672506332397461
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "surface_pressure"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "surface_pressure": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 130,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.532587+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "wind_speed_10m",
+      "request_status": "returned",
+      "unit": "km/h",
+      "available_variables": [
+        "wind_speed_10m"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.19085407257080078
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "wind_speed_10m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "wind_speed_10m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 169,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.547331+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "wind_direction_10m",
+      "request_status": "returned",
+      "unit": "°",
+      "available_variables": [
+        "wind_direction_10m"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.14197826385498047
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "wind_direction_10m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "wind_direction_10m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 339,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.592835+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "wind_gusts_10m",
+      "request_status": "returned",
+      "unit": "km/h",
+      "available_variables": [
+        "wind_gusts_10m"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.15103816986083984
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "wind_gusts_10m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "wind_gusts_10m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 120,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.613296+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "precipitation",
+      "request_status": "returned",
+      "unit": "mm",
+      "available_variables": [
+        "precipitation"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.13744831085205078
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "precipitation"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "precipitation": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 29,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.686457+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "rain",
+      "request_status": "returned",
+      "unit": "mm",
+      "available_variables": [
+        "rain"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.24902820587158203
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "rain"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "rain": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 15,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.700103+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "cloud_cover",
+      "request_status": "returned",
+      "unit": "%",
+      "available_variables": [
+        "cloud_cover"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.10514259338378906
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "cloud_cover"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "cloud_cover": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 100,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:56.714530+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "shortwave_radiation",
+      "request_status": "returned",
+      "unit": "W/m²",
+      "available_variables": [
+        "shortwave_radiation"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.07176399230957031
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "shortwave_radiation"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "shortwave_radiation": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 565,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.276209+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "boundary_layer_height",
+      "request_status": "returned",
+      "unit": "m",
+      "available_variables": [
+        "boundary_layer_height"
+      ],
+      "response_metadata": {
+        "latitude": 19.086115,
+        "longitude": 72.85291,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.09822845458984375
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "boundary_layer_height"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "boundary_layer_height": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 409,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.288467+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "pm2_5",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "pm2_5"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.20313262939453125
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "pm2_5"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "pm2_5": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 673,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.358048+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "pm10",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "pm10"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.3509521484375
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "pm10"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "pm10": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 677,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.376561+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "carbon_dioxide",
+      "request_status": "returned",
+      "unit": "ppm",
+      "available_variables": [
+        "carbon_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.21910667419433594
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "carbon_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "carbon_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 103,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.380533+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "carbon_monoxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "carbon_monoxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.34034252166748047
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "carbon_monoxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "carbon_monoxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 614,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.474408+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "nitrogen_dioxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "nitrogen_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.21791458129882812
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "nitrogen_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "nitrogen_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 495,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.502090+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "sulphur_dioxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "sulphur_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.22172927856445312
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "sulphur_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "sulphur_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 472,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:57.549085+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "ozone",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "ozone"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.3591775894165039
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "ozone"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "ozone": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 392,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:58.116951+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "ammonia",
+      "request_status": "all_missing",
+      "unit": "μg/m³",
+      "available_variables": [
+        "ammonia"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.13315677642822266
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "ammonia"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "ammonia": 2160
+      },
+      "missing_count": 2160,
+      "missing_percentage": 100.0,
+      "unique_count": 0,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:58.252508+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "dust",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "dust"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.24652481079101562
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "dust"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "dust": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 58,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:58.366361+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "aerosol_optical_depth",
+      "request_status": "returned",
+      "unit": "",
+      "available_variables": [
+        "aerosol_optical_depth"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.25904178619384766
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "aerosol_optical_depth"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "aerosol_optical_depth": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 125,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:58.388741+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "methane",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "methane"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.2599954605102539
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "methane"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "methane": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 381,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:58.439148+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "nitrogen_monoxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "nitrogen_monoxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.20742416381835938
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "nitrogen_monoxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "nitrogen_monoxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 87,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:58.455419+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "european_aqi",
+      "request_status": "returned",
+      "unit": "EAQI",
+      "available_variables": [
+        "european_aqi"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 1.0067224502563477
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "european_aqi"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "european_aqi": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 314,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:58.524964+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "us_aqi",
+      "request_status": "returned",
+      "unit": "USAQI",
+      "available_variables": [
+        "us_aqi"
+      ],
+      "response_metadata": {
+        "latitude": 19.200005,
+        "longitude": 73.0,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 1.9576549530029297
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "us_aqi"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "us_aqi": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 244,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:58.534953+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "temperature_2m",
+      "request_status": "returned",
+      "unit": "°C",
+      "available_variables": [
+        "temperature_2m"
+      ],
+      "response_metadata": {
+        "latitude": 19.226713,
+        "longitude": 72.99703,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.07736682891845703
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "temperature_2m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "temperature_2m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 180,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:59.116289+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "relative_humidity_2m",
+      "request_status": "returned",
+      "unit": "%",
+      "available_variables": [
+        "relative_humidity_2m"
+      ],
+      "response_metadata": {
+        "latitude": 19.226713,
+        "longitude": 72.99703,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.25653839111328125
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "relative_humidity_2m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "relative_humidity_2m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 84,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:59.291690+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "surface_pressure",
+      "request_status": "returned",
+      "unit": "hPa",
+      "available_variables": [
+        "surface_pressure"
+      ],
+      "response_metadata": {
+        "latitude": 19.226713,
+        "longitude": 72.99703,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.15175342559814453
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "surface_pressure"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "surface_pressure": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 129,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:59.296572+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "wind_speed_10m",
+      "request_status": "returned",
+      "unit": "km/h",
+      "available_variables": [
+        "wind_speed_10m"
+      ],
+      "response_metadata": {
+        "latitude": 19.226713,
+        "longitude": 72.99703,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.16021728515625
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "wind_speed_10m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "wind_speed_10m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 154,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:59.373175+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "wind_direction_10m",
+      "request_status": "returned",
+      "unit": "°",
+      "available_variables": [
+        "wind_direction_10m"
+      ],
+      "response_metadata": {
+        "latitude": 19.226713,
+        "longitude": 72.99703,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.12731552124023438
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "wind_direction_10m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "wind_direction_10m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 321,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:59.407040+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "wind_gusts_10m",
+      "request_status": "returned",
+      "unit": "km/h",
+      "available_variables": [
+        "wind_gusts_10m"
+      ],
+      "response_metadata": {
+        "latitude": 19.226713,
+        "longitude": 72.99703,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.1615285873413086
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "wind_gusts_10m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "wind_gusts_10m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 100,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:59.431905+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "precipitation",
+      "request_status": "returned",
+      "unit": "mm",
+      "available_variables": [
+        "precipitation"
+      ],
+      "response_metadata": {
+        "latitude": 19.226713,
+        "longitude": 72.99703,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.09202957153320312
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "precipitation"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "precipitation": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 27,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:59.447192+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "rain",
+      "request_status": "returned",
+      "unit": "mm",
+      "available_variables": [
+        "rain"
+      ],
+      "response_metadata": {
+        "latitude": 19.226713,
+        "longitude": 72.99703,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.18012523651123047
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "rain"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "rain": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 15,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:59.495332+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "cloud_cover",
+      "request_status": "returned",
+      "unit": "%",
+      "available_variables": [
+        "cloud_cover"
+      ],
+      "response_metadata": {
+        "latitude": 19.226713,
+        "longitude": 72.99703,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.48351287841796875
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "cloud_cover"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "cloud_cover": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 101,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:59.922646+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "shortwave_radiation",
+      "request_status": "returned",
+      "unit": "W/m²",
+      "available_variables": [
+        "shortwave_radiation"
+      ],
+      "response_metadata": {
+        "latitude": 19.226713,
+        "longitude": 72.99703,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.08738040924072266
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "shortwave_radiation"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "shortwave_radiation": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 561,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.196726+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "thane",
+      "location_name": "Thane",
+      "variable": "boundary_layer_height",
+      "request_status": "returned",
+      "unit": "m",
+      "available_variables": [
+        "boundary_layer_height"
+      ],
+      "response_metadata": {
+        "latitude": 19.226713,
+        "longitude": 72.99703,
+        "elevation": 11.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.080108642578125
+      },
+      "requested_parameters": {
+        "latitude": 19.2183,
+        "longitude": 72.9781,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "boundary_layer_height"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "boundary_layer_height": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 409,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.205644+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "pm2_5",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "pm2_5"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.24700164794921875
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "pm2_5"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "pm2_5": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 706,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.212122+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "pm10",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "pm10"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.4194974899291992
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "pm10"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "pm10": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 693,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.228440+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "carbon_dioxide",
+      "request_status": "returned",
+      "unit": "ppm",
+      "available_variables": [
+        "carbon_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.3401041030883789
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "carbon_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "carbon_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 121,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.268564+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "carbon_monoxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "carbon_monoxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.22900104522705078
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "carbon_monoxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "carbon_monoxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 787,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.283842+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "nitrogen_dioxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "nitrogen_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.27632713317871094
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "nitrogen_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "nitrogen_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 523,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.324860+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "sulphur_dioxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "sulphur_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.4564523696899414
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "sulphur_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "sulphur_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 435,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.701997+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "ozone",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "ozone"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.3502368927001953
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "ozone"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "ozone": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 261,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:00.992695+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "ammonia",
+      "request_status": "all_missing",
+      "unit": "μg/m³",
+      "available_variables": [
+        "ammonia"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.16200542449951172
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "ammonia"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "ammonia": 2160
+      },
+      "missing_count": 2160,
+      "missing_percentage": 100.0,
+      "unique_count": 0,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:01.201898+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "dust",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "dust"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.34427642822265625
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "dust"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "dust": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 56,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:01.220360+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "aerosol_optical_depth",
+      "request_status": "returned",
+      "unit": "",
+      "available_variables": [
+        "aerosol_optical_depth"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.25081634521484375
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "aerosol_optical_depth"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "aerosol_optical_depth": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 120,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:01.258893+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "methane",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "methane"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.21791458129882812
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "methane"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "methane": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 421,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:01.278013+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "nitrogen_monoxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "nitrogen_monoxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.23448467254638672
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "nitrogen_monoxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "nitrogen_monoxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 84,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:01.289272+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "european_aqi",
+      "request_status": "returned",
+      "unit": "EAQI",
+      "available_variables": [
+        "european_aqi"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 1.3991594314575195
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "european_aqi"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "european_aqi": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 161,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:01.368085+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "us_aqi",
+      "request_status": "returned",
+      "unit": "USAQI",
+      "available_variables": [
+        "us_aqi"
+      ],
+      "response_metadata": {
+        "latitude": 19.0,
+        "longitude": 73.100006,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 1.7600059509277344
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "us_aqi"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "us_aqi": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 187,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:01.798273+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "temperature_2m",
+      "request_status": "returned",
+      "unit": "°C",
+      "available_variables": [
+        "temperature_2m"
+      ],
+      "response_metadata": {
+        "latitude": 19.015816,
+        "longitude": 73.13609,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.09512901306152344
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "temperature_2m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "temperature_2m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 165,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:02.025193+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "relative_humidity_2m",
+      "request_status": "returned",
+      "unit": "%",
+      "available_variables": [
+        "relative_humidity_2m"
+      ],
+      "response_metadata": {
+        "latitude": 19.015816,
+        "longitude": 73.13609,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.23090839385986328
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "relative_humidity_2m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "relative_humidity_2m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 81,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:02.167421+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "surface_pressure",
+      "request_status": "returned",
+      "unit": "hPa",
+      "available_variables": [
+        "surface_pressure"
+      ],
+      "response_metadata": {
+        "latitude": 19.015816,
+        "longitude": 73.13609,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.17631053924560547
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "surface_pressure"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "surface_pressure": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 127,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:02.293417+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "wind_speed_10m",
+      "request_status": "returned",
+      "unit": "km/h",
+      "available_variables": [
+        "wind_speed_10m"
+      ],
+      "response_metadata": {
+        "latitude": 19.015816,
+        "longitude": 73.13609,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.2351999282836914
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "wind_speed_10m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "wind_speed_10m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 145,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:02.369301+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "wind_direction_10m",
+      "request_status": "returned",
+      "unit": "°",
+      "available_variables": [
+        "wind_direction_10m"
+      ],
+      "response_metadata": {
+        "latitude": 19.015816,
+        "longitude": 73.13609,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.1405477523803711
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "wind_direction_10m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "wind_direction_10m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 348,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:02.410085+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "wind_gusts_10m",
+      "request_status": "returned",
+      "unit": "km/h",
+      "available_variables": [
+        "wind_gusts_10m"
+      ],
+      "response_metadata": {
+        "latitude": 19.015816,
+        "longitude": 73.13609,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.13375282287597656
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "wind_gusts_10m"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "wind_gusts_10m": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 106,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:02.414433+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "precipitation",
+      "request_status": "returned",
+      "unit": "mm",
+      "available_variables": [
+        "precipitation"
+      ],
+      "response_metadata": {
+        "latitude": 19.015816,
+        "longitude": 73.13609,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.0826120376586914
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "precipitation"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "precipitation": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 30,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:02.565929+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "rain",
+      "request_status": "returned",
+      "unit": "mm",
+      "available_variables": [
+        "rain"
+      ],
+      "response_metadata": {
+        "latitude": 19.015816,
+        "longitude": 73.13609,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.24843215942382812
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "rain"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "rain": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 17,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:02.835744+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "cloud_cover",
+      "request_status": "returned",
+      "unit": "%",
+      "available_variables": [
+        "cloud_cover"
+      ],
+      "response_metadata": {
+        "latitude": 19.015816,
+        "longitude": 73.13609,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.14400482177734375
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "cloud_cover"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "cloud_cover": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 101,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:02.975896+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "shortwave_radiation",
+      "request_status": "returned",
+      "unit": "W/m²",
+      "available_variables": [
+        "shortwave_radiation"
+      ],
+      "response_metadata": {
+        "latitude": 19.015816,
+        "longitude": 73.13609,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.07700920104980469
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "shortwave_radiation"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "shortwave_radiation": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 585,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:04:03.124373+00:00",
+      "api": "historical_forecast",
+      "endpoint": "https://historical-forecast-api.open-meteo.com/v1/forecast",
+      "location_id": "panvel",
+      "location_name": "Panvel",
+      "variable": "boundary_layer_height",
+      "request_status": "returned",
+      "unit": "m",
+      "available_variables": [
+        "boundary_layer_height"
+      ],
+      "response_metadata": {
+        "latitude": 19.015816,
+        "longitude": 73.13609,
+        "elevation": 14.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 29.128670692443848
+      },
+      "requested_parameters": {
+        "latitude": 18.9888,
+        "longitude": 73.1101,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "boundary_layer_height"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "boundary_layer_height": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 387,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "unknown"
+    }
+  ]
+}
