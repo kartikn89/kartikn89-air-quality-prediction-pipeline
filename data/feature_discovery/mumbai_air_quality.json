@@ -1,0 +1,624 @@
+{
+  "period": {
+    "start": "2026-09-07",
+    "end": "2026-12-05"
+  },
+  "results": [
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.413344+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "pm2_5",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "pm2_5"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.21207332611083984
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "pm2_5"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "pm2_5": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 673,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.413758+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "pm10",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "pm10"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.2856254577636719
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "pm10"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "pm10": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 677,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.414051+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "carbon_dioxide",
+      "request_status": "returned",
+      "unit": "ppm",
+      "available_variables": [
+        "carbon_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.2865791320800781
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "carbon_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "carbon_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 95,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.414318+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "carbon_monoxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "carbon_monoxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.2574920654296875
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "carbon_monoxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "carbon_monoxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 756,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.414726+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "nitrogen_dioxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "nitrogen_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.25904178619384766
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "nitrogen_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "nitrogen_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 495,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.423375+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "sulphur_dioxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "sulphur_dioxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.24056434631347656
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "sulphur_dioxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "sulphur_dioxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 472,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.471235+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "ozone",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "ozone"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.25856494903564453
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "ozone"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "ozone": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 392,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:54.490320+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "ammonia",
+      "request_status": "all_missing",
+      "unit": "μg/m³",
+      "available_variables": [
+        "ammonia"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.13828277587890625
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "ammonia"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "ammonia": 2160
+      },
+      "missing_count": 2160,
+      "missing_percentage": 100.0,
+      "unique_count": 0,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.476363+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "dust",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "dust"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.21576881408691406
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "dust"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "dust": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 58,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.498748+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "aerosol_optical_depth",
+      "request_status": "returned",
+      "unit": "",
+      "available_variables": [
+        "aerosol_optical_depth"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.24235248565673828
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "aerosol_optical_depth"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "aerosol_optical_depth": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 125,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.593711+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "methane",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "methane"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.3389120101928711
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "methane"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "methane": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 654,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.630990+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "nitrogen_monoxide",
+      "request_status": "returned",
+      "unit": "μg/m³",
+      "available_variables": [
+        "nitrogen_monoxide"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.24056434631347656
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "nitrogen_monoxide"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "nitrogen_monoxide": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 87,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.641821+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "european_aqi",
+      "request_status": "returned",
+      "unit": "EAQI",
+      "available_variables": [
+        "european_aqi"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 0.9769201278686523
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "european_aqi"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "european_aqi": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 314,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    },
+    {
+      "requested_at_utc": "2026-12-06T18:03:55.661152+00:00",
+      "api": "air_quality",
+      "endpoint": "https://air-quality-api.open-meteo.com/v1/air-quality",
+      "location_id": "mumbai",
+      "location_name": "Mumbai",
+      "variable": "us_aqi",
+      "request_status": "returned",
+      "unit": "USAQI",
+      "available_variables": [
+        "us_aqi"
+      ],
+      "response_metadata": {
+        "latitude": 19.099998,
+        "longitude": 72.90001,
+        "elevation": 8.0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "utc_offset_seconds": 0,
+        "generationtime_ms": 1.607060432434082
+      },
+      "requested_parameters": {
+        "latitude": 19.0728,
+        "longitude": 72.8826,
+        "start_date": "2026-09-07",
+        "end_date": "2026-12-05",
+        "timezone": "UTC",
+        "hourly": "us_aqi"
+      },
+      "row_count": 2160,
+      "array_lengths": {
+        "time": 2160,
+        "us_aqi": 2160
+      },
+      "missing_count": 0,
+      "missing_percentage": 0.0,
+      "unique_count": 244,
+      "coverage_start": "2026-09-07T00:00",
+      "coverage_end": "2026-12-05T23:00",
+      "median_interval_minutes": 60.0,
+      "duplicate_timestamp_count": 0,
+      "historical_semantics": "unknown: endpoint response does not identify per-row observation vs reanalysis/forecast vintage",
+      "vintage_reproducible": "not_applicable"
+    }
+  ]
+}

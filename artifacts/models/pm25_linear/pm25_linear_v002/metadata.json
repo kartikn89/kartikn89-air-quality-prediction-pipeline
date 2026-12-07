@@ -1,0 +1,241 @@
+{
+  "model_name": "pm25_linear",
+  "model_version": "pm25_linear_v002",
+  "created_at_utc": "2026-12-07T04:04:44.439121+00:00",
+  "purpose": "experimental educational demonstration; not a validated air-quality forecasting service",
+  "estimator": "sklearn.pipeline.Pipeline(ColumnTransformer, LinearRegression)",
+  "preprocessing": {
+    "numeric": "median imputation then StandardScaler",
+    "categorical": "most-frequent imputation then OneHotEncoder(handle_unknown=ignore)"
+  },
+  "feature_names": [
+    "hour",
+    "day_of_week",
+    "day_of_year",
+    "month",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "day_of_year_sin",
+    "day_of_year_cos",
+    "forecast_horizon_hours",
+    "location_id"
+  ],
+  "numeric_features": [
+    "hour",
+    "day_of_week",
+    "day_of_year",
+    "month",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "day_of_year_sin",
+    "day_of_year_cos",
+    "forecast_horizon_hours"
+  ],
+  "categorical_features": [
+    "location_id"
+  ],
+  "target": "PM2.5 at target_timestamp (\u03bcg/m\u00b3)",
+  "feature_semantics": "target-time calendar values are deterministic and known at issue time; no future actual PM2.5, AQI, pollutant or weather value is a predictor",
+  "max_horizon_hours": 24,
+  "training_period": {
+    "train_issue_start": "2026-09-07T00:00:00+00:00",
+    "train_issue_end": "2026-11-16T22:00:00+00:00",
+    "test_issue_start": "2026-11-17T23:00:00+00:00",
+    "test_issue_end": "2026-12-05T22:00:00+00:00",
+    "test_target_start": "2026-11-18T00:00:00+00:00",
+    "test_target_end": "2026-12-05T23:00:00+00:00",
+    "purge_hours": "24",
+    "purged_issue_boundary": "2026-11-16T23:00:00+00:00"
+  },
+  "training_rows": 122616,
+  "testing_rows": 30276,
+  "metrics": {
+    "model": {
+      "mae": 26.566952844501824,
+      "rmse": 33.7714411941617,
+      "r2": -0.9556916370580371
+    },
+    "persistence_baseline": {
+      "mae": 19.607920465054825,
+      "rmse": 26.26913544846254,
+      "r2": -0.183294236615841
+    },
+    "by_location": {
+      "mumbai": {
+        "mae": 25.732489131138014,
+        "rmse": 31.688771371092695,
+        "r2": -1.2593698461727736
+      },
+      "panvel": {
+        "mae": 28.235880271229437,
+        "rmse": 37.59221008365163,
+        "r2": -0.6433147991952899
+      },
+      "thane": {
+        "mae": 25.732489131138017,
+        "rmse": 31.688771371092695,
+        "r2": -1.259369846172774
+      }
+    },
+    "by_horizon_hours": {
+      "1": {
+        "mae": 26.385168707622597,
+        "rmse": 33.51701929169211,
+        "r2": -0.9620353205562289
+      },
+      "2": {
+        "mae": 26.397643107036195,
+        "rmse": 33.54016621018805,
+        "r2": -0.9602206176570249
+      },
+      "3": {
+        "mae": 26.41889409941983,
+        "rmse": 33.568145535403225,
+        "r2": -0.9590103829014089
+      },
+      "4": {
+        "mae": 26.440676587514705,
+        "rmse": 33.5961377474909,
+        "r2": -0.9578581794000833
+      },
+      "5": {
+        "mae": 26.462383715842744,
+        "rmse": 33.62321013896872,
+        "r2": -0.9567644682479994
+      },
+      "6": {
+        "mae": 26.48655986741163,
+        "rmse": 33.649745607200096,
+        "r2": -0.9559978193591183
+      },
+      "7": {
+        "mae": 26.511183931475458,
+        "rmse": 33.6768266129327,
+        "r2": -0.9556831184450882
+      },
+      "8": {
+        "mae": 26.536278923934002,
+        "rmse": 33.705352356048984,
+        "r2": -0.955714130213589
+      },
+      "9": {
+        "mae": 26.557229499940494,
+        "rmse": 33.73219794895504,
+        "r2": -0.9558200551372731
+      },
+      "10": {
+        "mae": 26.57034055684022,
+        "rmse": 33.75446765323848,
+        "r2": -0.9559529779570637
+      },
+      "11": {
+        "mae": 26.562103046094517,
+        "rmse": 33.757543727012965,
+        "r2": -0.9563995376505028
+      },
+      "12": {
+        "mae": 26.550488482171456,
+        "rmse": 33.75714486507575,
+        "r2": -0.9571425747763955
+      },
+      "13": {
+        "mae": 26.547948699583618,
+        "rmse": 33.76628209925583,
+        "r2": -0.9576090359173348
+      },
+      "14": {
+        "mae": 26.54340677601969,
+        "rmse": 33.76878518604137,
+        "r2": -0.9573045309250867
+      },
+      "15": {
+        "mae": 26.543033874362788,
+        "rmse": 33.780064944481445,
+        "r2": -0.9564736519452026
+      },
+      "16": {
+        "mae": 26.555885111084493,
+        "rmse": 33.80384859913861,
+        "r2": -0.9553114446635205
+      },
+      "17": {
+        "mae": 26.58324535765596,
+        "rmse": 33.83520139066628,
+        "r2": -0.9544370407493374
+      },
+      "18": {
+        "mae": 26.620273778372123,
+        "rmse": 33.86878221483431,
+        "r2": -0.9541013850555584
+      },
+      "19": {
+        "mae": 26.658708250821324,
+        "rmse": 33.90204318239651,
+        "r2": -0.953958264668429
+      },
+      "20": {
+        "mae": 26.693651764776334,
+        "rmse": 33.934014131451576,
+        "r2": -0.9536890501185225
+      },
+      "21": {
+        "mae": 26.72471237070358,
+        "rmse": 33.96508609338871,
+        "r2": -0.9531527554059878
+      },
+      "22": {
+        "mae": 26.74791465286019,
+        "rmse": 33.99367704681376,
+        "r2": -0.9521003628812514
+      },
+      "23": {
+        "mae": 26.766856151425024,
+        "rmse": 34.020963007104115,
+        "r2": -0.950695944841035
+      },
+      "24": {
+        "mae": 26.784056160042546,
+        "rmse": 34.04784241437096,
+        "r2": -0.9490971048199828
+      }
+    },
+    "row_count": 30276
+  },
+  "source": "Open-Meteo Air Quality API CAMS grid estimates; not regulatory ground-monitor observations",
+  "source_snapshot": "data/training/pm25_hourly.csv",
+  "training_data_semantics_warning": "historical API response does not establish real-time observation/vintage semantics; issue-time PM2.5 availability is conditional",
+  "code_git_sha": "0da7b128cef5ed629b384d277631be190c65f0d4",
+  "python_version": "3.13.7",
+  "scikit_learn_version": "1.9.1",
+  "package_versions": {
+    "pm25-forecasting-pipeline": "0.1.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "prefect": "3.9.6",
+    "supabase": "2.34.1",
+    "pydantic-settings": "2.16.4"
+  },
+  "artifact_sha256": "fc4735794509942ecabf60cc13bfcd0c06fb876d68287afefd86660a29453b7d",
+  "source_coverage": {
+    "first_timestamp_utc": "2026-09-07T00:00:00+00:00",
+    "last_timestamp_utc": "2026-12-05T23:00:00+00:00",
+    "rows_by_location": {
+      "mumbai": 2160,
+      "panvel": 2160,
+      "thane": 2160
+    },
+    "units_by_location": {
+      "mumbai": "\u03bcg/m\u00b3",
+      "panvel": "\u03bcg/m\u00b3",
+      "thane": "\u03bcg/m\u00b3"
+    },
+    "missing_pm2_5_rows": 0,
+    "duplicate_location_timestamps": 0
+  },
+  "supabase_registry_status": "not registered: Supabase credentials are not configured",
+  "code_git_sha_note": "The working tree contained uncommitted model implementation changes at training time; code_git_sha is the base HEAD."
+}
