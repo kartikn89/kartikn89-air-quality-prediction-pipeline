@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local project environments and settings
+.venv/
+.env
+.env.*
+!.env.example
+venv/
+
+# Local databases, exports, runtime logs and caches
+*.sqlite
+*.sqlite3
+*.db
+logs/
+tmp/
+temp/
+data/predictions/
+data/cache/
+*.tmp
+*.swp
+
+# Local-only model experiments; versioned artifacts under artifacts/models stay tracked
+artifacts/tmp/
+artifacts/experiments/

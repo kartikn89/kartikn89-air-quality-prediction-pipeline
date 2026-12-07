@@ -4,11 +4,12 @@ from __future__ import annotations
 import argparse
 import json
 import time
+from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from dataclasses import asdict, dataclass
-from datetime import date, datetime, timedelta, timezone
+from datetime import UTC, date, datetime, timedelta, timezone
+from itertools import pairwise
 from pathlib import Path
-from typing import Any, Callable
+from typing import Any
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import urlopen
@@ -84,8 +85,8 @@ def profile_payload(payload: dict[str, Any], variable: str, location_id: str, lo
         missing = len(values) - len(present)
         unique = len({json.dumps(v, sort_keys=True) for v in present})
         status = "returned" if present else "all_missing"
-    parsed = [datetime.fromisoformat(t.replace("Z", "+00:00")) for t in times]
-    diffs = [(b-a).total_seconds() / 60 for a, b in zip(parsed, parsed[1:])]
+    parsed = [datetime.fromisoformat(f"{t[:-1]}+00:00" if t.endswith("Z") else t) for t in times]
+    diffs = [(b - a).total_seconds() / 60 for a, b in pairwise(parsed)]
     interval = sorted(diffs)[len(diffs)//2] if diffs else None
     duplicate_count = len(times) - len(set(times))
     return {
@@ -114,11 +115,11 @@ def discover(start_date: str, end_date: str, timeout: float = 30, retries: int =
 
     def run(job: tuple[Any, ...]) -> dict[str, Any]:
         api, endpoint, variable, location_id, name, params = job
-        requested_at = datetime.now(timezone.utc).isoformat()
+        requested_at = datetime.now(UTC).isoformat()
         try:
             payload = fetch(endpoint, params, timeout=timeout, retries=retries)
             return profile_payload(payload, variable, location_id, name, api, endpoint, params, requested_at)
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001 - preserve errors for each independent diagnostic request
             return {"requested_at_utc": requested_at, "api": api, "endpoint": endpoint, "location_id": location_id,
                     "location_name": name, "variable": variable, "request_status": "request_error", "error": str(exc),
                     "unit": None, "available_variables": [], "requested_parameters": params,
@@ -205,7 +206,7 @@ def render_assessment(results: list[dict[str, Any]], start_date: str, end_date: 
         lines.append("| " + " | ".join(map(cell, [feature, "engineered feature family", unit, "Derived from issue/target time or causal historical context", "derived", "same shared feature contract", "derived / latest known context", "yes, if causal cutoff is enforced", "not applicable", "not applicable; calculated after validation", "hourly context / target timestamp", decision, decision])) + " |")
     returned_air = [v for v in AIR_VARIABLES if v not in ("pm2_5", "european_aqi", "us_aqi") and all(by_key.get((loc,v),{}).get("request_status") == "returned" for loc in LOCATIONS)]
     all_null_air = [v for v in AIR_VARIABLES if any(by_key.get((loc,v),{}).get("request_status") == "all_missing" for loc in LOCATIONS)]
-    lines += ["", "## Eligibility classification", "", "These are availability and leakage classifications, not evidence of predictive value. Model inclusion remains subject to causal data reconstruction and later validation.", "", f"- **Eligible now (deterministic inputs / target):** PM2.5 as the supervised target only; calendar/time fields, cyclic encodings, location identifier, and forecast horizon. Lags/rolling families are eligible only after enforcing their issue-time cutoff.", f"- **Conditional candidates:** {', '.join(returned_air) or 'none'} as latest-known pollutant context/lag features, conditional on a verified inference-time source, ingestion latency, staleness rules, and causal alignment. All historical forecast weather variables ({', '.join(WEATHER_VARIABLES)}) are technically available but conditional on reconstructing compatible forecast vintages; until then exclude from production v1.", f"- **Excluded from v1:** {', '.join(all_null_air) or 'none'} because the returned arrays were entirely null; `european_aqi` and `us_aqi` because they can encode PM2.5 and other target-related pollutant values; future-time `pm2_5` or any future pollutant series because of leakage and vintage mismatch.", "- **Not established:** predictive benefit for any variable. No correlation or model-performance claim was assessed in discovery.", "", "## API validation and diagnostics", "", "The sanitized request-by-request validation log is `data/feature_discovery/api_validation_log.json`. It records each endpoint, variable, location, sanitized parameters, status, returned unit, row/missing counts, resolution, and any error. Location/API diagnostic files are `data/feature_discovery/mumbai_air_quality.json`, `mumbai_historical_forecast.json`, `thane_air_quality.json`, `thane_historical_forecast.json`, `panvel_air_quality.json`, and `panvel_historical_forecast.json`.", ""]
+    lines += ["", "## Eligibility classification", "", "These are availability and leakage classifications, not evidence of predictive value. Model inclusion remains subject to causal data reconstruction and later validation.", "", "- **Eligible now (deterministic inputs / target):** PM2.5 as the supervised target only; calendar/time fields, cyclic encodings, location identifier, and forecast horizon. Lags/rolling families are eligible only after enforcing their issue-time cutoff.", f"- **Conditional candidates:** {', '.join(returned_air) or 'none'} as latest-known pollutant context/lag features, conditional on a verified inference-time source, ingestion latency, staleness rules, and causal alignment. All historical forecast weather variables ({', '.join(WEATHER_VARIABLES)}) are technically available but conditional on reconstructing compatible forecast vintages; until then exclude from production v1.", f"- **Excluded from v1:** {', '.join(all_null_air) or 'none'} because the returned arrays were entirely null; `european_aqi` and `us_aqi` because they can encode PM2.5 and other target-related pollutant values; future-time `pm2_5` or any future pollutant series because of leakage and vintage mismatch.", "- **Not established:** predictive benefit for any variable. No correlation or model-performance claim was assessed in discovery.", "", "## API validation and diagnostics", "", "The sanitized request-by-request validation log is `data/feature_discovery/api_validation_log.json`. It records each endpoint, variable, location, sanitized parameters, status, returned unit, row/missing counts, resolution, and any error. Location/API diagnostic files are `data/feature_discovery/mumbai_air_quality.json`, `mumbai_historical_forecast.json`, `thane_air_quality.json`, `thane_historical_forecast.json`, `panvel_air_quality.json`, and `panvel_historical_forecast.json`.", ""]
     lines += ["", "## Live findings by location", "", "| Location | Air Quality API | Historical Forecast API |", "|---|---|---|"]
     for loc, (name, _, _) in LOCATIONS.items():
         air = [by_key[(loc,v)] for v in AIR_VARIABLES]
