@@ -1,7 +1,7 @@
 """Prefect orchestration entry points for training and prediction."""
 import json
-from pathlib import Path
 import sys
+from pathlib import Path
 
 # Prefect loads entrypoints as scripts, which may omit the repository's src/ directory
 # from sys.path even after the deployment pull step installs the editable project.
