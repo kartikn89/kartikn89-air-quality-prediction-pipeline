@@ -1,8 +1,8 @@
 # PM2.5 Forecasting Deployment Handoff
 
-**Prepared:** 2026-12-07  
-**Branch reviewed:** `feat/discovery`  
-**Scope:** Repository deployment scaffolding is prepared locally. No cloud deployment, credential configuration, staging, commit, or push has been performed.
+**Updated:** 2026-12-10
+**Branch reviewed:** `codex/cloud-deployment-scaffolding`
+**Scope:** Cloud setup is in progress. The Supabase schema and dashboard read access are live, Prefect workspace and managed work pool have been created, and deployment credentials are stored in GitHub and Prefect. Deployment registration, scheduled-run verification, and Streamlit hosting remain.
 
 ## 1. Project overview
 
@@ -31,9 +31,9 @@ flowchart LR
     SB -.->|No deployed read path exists| UI
 ```
 
-The implemented training command fetches the Air Quality API directly and saves a local CSV snapshot. It does not ingest observations into Supabase or read the training data from Supabase. The Prefect module wraps training, prediction, and preprocessing/EDA flows; `prefect.yaml` defines a two-minute DataOps deployment and a daily forecast deployment, but no Cloud work pool or worker has been configured. The base Supabase migration is applied, the model is registered, and one forecast run is stored. Public dashboard access and Streamlit hosting remain unverified.
+The implemented training command fetches the Air Quality API directly and saves a local CSV snapshot. It does not ingest observations into Supabase or read the training data from Supabase. The Prefect module wraps training, prediction, and preprocessing/EDA flows; `prefect.yaml` defines a two-minute DataOps deployment and a daily forecast deployment. The base Supabase migration, dashboard read-access migration, and API schema exposure are configured. The model is registered, and one forecast run is stored. A Prefect Cloud workspace and Serverless work pool (`pm25-managed`) have been created; no cloud deployment run or hosted Streamlit app has yet been verified.
 
-Deployment scaffolding includes a Prefect DataOps deployment scheduled every two minutes, a daily prediction deployment, a GitHub Actions Ruff/deploy workflow, a Streamlit dashboard with Prefect API details, and a Supabase read-only migration for the dashboard. The base schema and one forecast run are present in Supabase. Public read access remains unapproved; GitHub publishing access, the worker, cloud secrets, Streamlit hosting, and successful cloud runs remain to be completed.
+Deployment scaffolding includes a Prefect DataOps deployment scheduled every two minutes, a daily prediction deployment, a GitHub Actions Ruff/deploy workflow, a Streamlit dashboard with Prefect API details, and a Supabase read-only migration for the dashboard. The base schema, read access, and one forecast run are present in Supabase. The Prefect workspace and `pm25-managed` Serverless pool are ready. Cloud secrets, deployment registration, scheduled run verification, Streamlit hosting, and successful cloud runs remain to be completed.
 
 ## 2. Current implementation status
 
@@ -53,16 +53,16 @@ The existing test suite was run during this handoff review: **13 tests passed**.
 ### Implemented but not tested against external services
 
 - A downloader for Open-Meteo historical PM2.5 is present. The checked-in snapshot was obtained from the public endpoint during implementation, but this handoff did not make a new external request.
-- The Supabase base migration is applied to the active project; location rows, model registration, and a 72-row forecast run were verified. Public read access and API schema exposure have not been enabled.
-- Prefect DataOps and prediction flow definitions are present. Cloud connectivity, worker, work pool, deployments, schedules, retries, and persisted flow IDs have not been verified.
+- The Supabase base migration and dashboard read-access migration are applied to the active project; three location rows, model registration, 72 forecast rows, RLS, and exposed `pm25` Data API schema were verified.
+- Prefect workspace `PM2.5 Air Quality Prediction/default` and Serverless pool `pm25-managed` exist. Deployments, schedules, runtime credentials, retries, and persisted flow IDs have not been verified.
 
 ### Not implemented or awaiting deployment
 
 - Streamlit dashboard source (`app.py`) is implemented; Streamlit hosting and remote data access are unverified.
 - Production ingestion/backfill flows that persist Open-Meteo data to Supabase.
 - Supabase-backed training-data retrieval.
-- Prefect deployment definitions and GitHub Actions deployment workflow are prepared. Prefect Cloud workspace, `pm25-process` worker pool/worker, secrets, and successful deployment/run remain unverified.
-- The dashboard read-access migration is prepared but awaits approval; the `pm25` schema is not exposed through the Data API yet.
+- Prefect deployment definitions and GitHub Actions deployment workflow are prepared. The definitions now target the existing `pm25-managed` Serverless pool. Prefect and Supabase runtime secrets and a successful deployment/run remain pending.
+- The dashboard read-access migration is applied and the `pm25` schema is exposed through the Data API with RLS and read-only policies.
 - Automated remote prediction persistence is not enabled; one seed forecast run was inserted and verified.
 - Cloud secret-store integration and production runtime configuration.
 
@@ -191,7 +191,7 @@ Start the Streamlit dashboard locally after setting `SUPABASE_URL` and `SUPABASE
 uv run streamlit run app.py
 ```
 
-`prefect.yaml` defines the two-minute DataOps deployment and daily next-24-hour forecast deployment. A `pm25-process` work pool and active worker must be provisioned in Prefect Cloud before scheduled runs can execute.
+`prefect.yaml` defines the two-minute DataOps deployment and daily next-24-hour forecast deployment on the `pm25-managed` Prefect Serverless pool. No worker host is needed.
 
 ## 6. Deployment responsibilities and prerequisites
 
@@ -199,9 +199,8 @@ The receiving team should complete and verify these steps in the target accounts
 
 ### Prefect
 
-- Create/identify the Prefect Cloud workspace and service identity; configure `PREFECT_API_URL` and `PREFECT_API_KEY` in the deployment secret store.
-- Create a Prefect Cloud `process` work pool named `pm25-process`. On the worker host, clone this repository, run `uv sync --locked`, configure the Supabase runtime secrets, and start `uv run prefect worker start --pool pm25-process`. The deployment pulls the public GitHub `main` branch into its flow run working directory.
-- Configure `PREFECT_API_URL` and `PREFECT_API_KEY` as GitHub repository secrets so the deploy workflow can apply `prefect.yaml` on main-branch pushes. Give the worker `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` as runtime environment secrets.
+- Prefect Cloud workspace `PM2.5 Air Quality Prediction/default` and Serverless work pool `pm25-managed` have been created. The pool has the required runtime packages, small compute profile, and Supabase runtime environment; no worker host is needed. Flow runs pull the public GitHub `main` branch into their working directory.
+- GitHub repository Actions secrets `PREFECT_API_URL` and `PREFECT_API_KEY` are configured for the deployment workflow. The Prefect API key currently expires on 2027-01-09 and must be rotated before then.
 - `prefect.yaml` schedules DataOps every two minutes and prediction daily at 06:00 Asia/Kolkata. The forecast uses `pm25_linear_v002` and still emits hourly horizons 1–24. The DataOps run reports missingness, types, numeric and location correlations, PM2.5 bins, location encoding counts, and coefficient-importance summaries to Prefect logs.
 - Register a successful flow run and verify that `prefect_flow_run_id` is saved with forecast rows.
 
@@ -209,15 +208,15 @@ The receiving team should complete and verify these steps in the target accounts
 
 - The base migration `supabase/migrations/202612070001_pm25_model_predictions.sql` is applied to the single active project; the three location seed rows were verified.
 - Verify the table/index constraints and migration idempotency in a non-production environment.
-- Expose the `pm25` schema in Supabase API settings for PostgREST access. Confirm `service_role` can access it and browser/public roles cannot write sensitive tables.
-- Store `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` in the server-side secret manager. Do not put the service-role key in Streamlit client/browser configuration.
+- The `pm25` schema is exposed in Supabase Data API settings. RLS and read-only anon/authenticated policies are enabled for dashboard reads; no browser/public write access is granted.
+- `SUPABASE_URL` and the Supabase server-side secret key are configured in the Prefect managed-pool runtime. Do not put this key in Streamlit client/browser configuration.
 - The checked-in v002 artifact has been checksum-validated and registered in the project; one local prediction run is stored and verified with 72 rows.
 - The flow loads the checked-in artifact from the repository clone, not from the registry's `artifact_uri`. Keep the deployment parameter and artifact path aligned; move artifacts to shared storage if they stop being versioned in Git.
 
 ### Streamlit
 
 - Deploy `app.py` from the repository root to Streamlit Community Cloud. Add `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `PREFECT_API_URL`, and a read-scoped `PREFECT_API_KEY` as Streamlit secrets; never provide the service-role key or Prefect deployment key to the dashboard.
-- Public Supabase read access is still awaiting explicit approval. The dashboard migration enables RLS with read-only policies for anon/authenticated and grants schema usage plus table SELECT. After approval, apply it and expose the `pm25` schema in the Supabase Data API settings.
+- The public dashboard read policies and `pm25` schema exposure are configured. The hosted app still needs to be created and its read-only Supabase and Prefect API settings added.
 
 ### Acceptance evidence
 
@@ -243,10 +242,10 @@ The source values are Open-Meteo CAMS grid estimates, not regulatory monitoring 
 - **Pollutant freshness:** No pollutant lag is used in v002. Availability, source latency, and maximum staleness of issue-time pollutant context remain unresolved.
 - **Model performance:** Negative R² and worse MAE/RMSE than persistence indicate poor held-out performance. The baseline should not be deployed as a trusted public forecast without additional evaluation and an explicit product decision.
 - **Data semantics:** Air Quality API history is modeled CAMS data; historic values are not verified as contemporaneously available observations.
-- **Supabase integration tests:** Current tests use a fake client. Migration application, API schema exposure, authorization, actual upsert, foreign-key behavior, and remote idempotency remain untested.
-- **Supabase security:** RLS is currently disabled on the three `pm25` tables. The live project reports that `anon` has no schema usage or table privileges, so anonymous API access is currently denied. Enable RLS with the reviewed read-only policies before granting dashboard read access.
+- **Supabase integration:** RLS, schema exposure, seed rows, model registration, and 72 forecast rows were verified in the connected project. Automated tests still use a fake client; repeat-run idempotency and production-like failure behavior need acceptance checks.
+- **Supabase security:** RLS is enabled on the three exposed `pm25` tables with read-only anon/authenticated policies. Keep `SUPABASE_SERVICE_ROLE_KEY` only in the Prefect server-side runtime.
 - **Prefect integration tests:** Flow functions exist, but Cloud authentication, worker environment, deployment packaging, schedules, retries, and run logging have not been exercised.
-- **Streamlit:** The app and public read migration are implemented; hosted app configuration, PostgREST schema exposure, and live reads remain unverified.
+- **Streamlit:** The app and public read migration are implemented; hosted app configuration and live dashboard reads remain unverified.
 - **Artifact version:** `v001` is an earlier run and has inconsistent purge-boundary metadata. `v002` is the reported artifact; the receiving team should retain or exclude v001 deliberately and avoid selecting it as active.
 - **Generated training data:** Confirm repository/data-retention policy permits committing the 90-day public-source CSV. It supports reproducibility, but a deployment may instead fetch from the source or a governed data store.
 
@@ -255,14 +254,14 @@ The source values are Open-Meteo CAMS grid estimates, not regulatory monitoring 
 - [ ] Confirm the reviewed working-tree files intended for handoff are staged by the repository owner; exclude `.env`, credentials, caches, and local prediction output.
 - [ ] Decide whether to retain the historical `v001` artifact and the generated training CSV in Git.
 - [ ] Confirm the `v002` artifact checksum against its metadata and make it available to the chosen worker.
-- [ ] Configure production secrets in the approved secret manager; verify no secret entered Git history or logs.
-- [ ] Apply the SQL migration in the target Supabase project and verify schema exposure, grants, constraints, seed locations, and service-role access.
+- [x] Configure Prefect and Supabase runtime secrets; verify no secret entered Git history or logs.
+- [x] Apply the SQL migrations and verify schema exposure, read-only grants, seed locations, model registration, and forecast rows.
 - [ ] Run model registration and confirm the expected active model version and checksum.
 - [ ] Run one prediction flow and verify 72 hourly forecasts (3 locations × 24 horizons), issue/target timestamps, version, flow-run ID, and status.
 - [ ] Verify the DataOps deployment runs every two minutes, logs preprocessing/EDA details, and the dashboard displays at least four Prefect API-derived details.
 - [ ] Run `scripts/prefect_api_smoke.py`, record successful HTTP statuses, and capture the dashboard/API screenshots required by the assignment.
 - [ ] Verify repeat-run upserts preserve forecast vintages and do not overwrite a different prediction run.
-- [ ] Deploy Prefect worker/deployments/schedules and verify observability, retry behavior, and failure alerts.
-- [ ] Decide whether to implement Streamlit; if so, verify read-only access and that no service-role key reaches the client.
+- [ ] Save Prefect and Supabase runtime secrets, register deployments, and verify scheduled runs and observability. No worker is needed for the Serverless pool.
+- [ ] Deploy Streamlit and verify read-only access and that no service-role key reaches the client.
 - [ ] Review the model's underperformance and source limitations; approve or reject any operational use explicitly.
 - [ ] Record external integration tests and deployment evidence without including secrets.
