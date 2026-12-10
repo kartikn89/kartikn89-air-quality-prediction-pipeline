@@ -1,6 +1,13 @@
 """Prefect orchestration entry points for training and prediction."""
 import json
+import sys
 from pathlib import Path
+
+# Prefect loads entrypoints as scripts, which may omit the repository's src/ directory
+# from sys.path even after the deployment pull step installs the editable project.
+_SRC_ROOT = str(Path(__file__).resolve().parents[1])
+if _SRC_ROOT not in sys.path:
+    sys.path.insert(0, _SRC_ROOT)
 
 from prefect import flow, get_run_logger
 
