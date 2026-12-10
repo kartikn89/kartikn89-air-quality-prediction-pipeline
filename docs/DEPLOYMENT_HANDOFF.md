@@ -1,8 +1,8 @@
 # PM2.5 Forecasting Deployment Handoff
 
 **Updated:** 2026-12-10
-**Branch reviewed:** `codex/cloud-deployment-scaffolding`
-**Scope:** Cloud setup is in progress. The Supabase schema and dashboard read access are live, Prefect workspace and managed work pool have been created, and deployment credentials are stored in GitHub and Prefect. Main-branch deployment succeeded, including the package install pull step, but new scheduled runs still fail to import `pm25_forecast`. A source-path bootstrap fix is prepared for Prefect's script-based flow loader. Streamlit hosting is blocked because the signed-in Streamlit account does not have GitHub admin access to this repository.
+**Branch reviewed:** `main` (post-PR #5)
+**Scope:** Cloud setup is in progress. The Supabase schema and dashboard read access are live, Prefect workspace and managed work pool have been created, and deployment credentials are stored in GitHub and Prefect. PR #5 merged the `src/` path bootstrap fix into `main` and the GitHub Actions deploy workflow registered the updated deployments, though scheduled cloud runs still need verification. Streamlit hosting is blocked until the signed-in Streamlit account is granted GitHub access to this repository.
 
 ## 1. Project overview
 
@@ -201,7 +201,7 @@ The receiving team should complete and verify these steps in the target accounts
 
 - Prefect Cloud workspace `PM2.5 Air Quality Prediction/default` and Serverless work pool `pm25-managed` have been created. The pool has the required runtime packages, small compute profile, and Supabase runtime environment; no worker host is needed. Flow runs pull the public GitHub `main` branch into their working directory.
 - GitHub repository Actions secrets `PREFECT_API_URL` and `PREFECT_API_KEY` are configured for the deployment workflow. The Prefect API key currently expires on 2027-01-09 and must be rotated before then.
-- `prefect.yaml` schedules DataOps every two minutes and prediction daily at 06:00 Asia/Kolkata. The forecast uses `pm25_linear_v002` and still emits hourly horizons 1–24. The DataOps run reports missingness, types, numeric and location correlations, PM2.5 bins, location encoding counts, and coefficient-importance summaries to Prefect logs.
+- `prefect.yaml` schedules DataOps every two minutes and prediction daily at 00:30 Asia/Kolkata (`30 0 * * *`). The forecast uses `pm25_linear_v002` and still emits hourly horizons 1–24. The DataOps run reports missingness, types, numeric and location correlations, PM2.5 bins, location encoding counts, and coefficient-importance summaries to Prefect logs.
 - Register a successful flow run and verify that `prefect_flow_run_id` is saved with forecast rows.
 
 ### Supabase
@@ -244,7 +244,7 @@ The source values are Open-Meteo CAMS grid estimates, not regulatory monitoring 
 - **Data semantics:** Air Quality API history is modeled CAMS data; historic values are not verified as contemporaneously available observations.
 - **Supabase integration:** RLS, schema exposure, seed rows, model registration, and 72 forecast rows were verified in the connected project. Automated tests still use a fake client; repeat-run idempotency and production-like failure behavior need acceptance checks.
 - **Supabase security:** RLS is enabled on the three exposed `pm25` tables with read-only anon/authenticated policies. Keep `SUPABASE_SERVICE_ROLE_KEY` only in the Prefect server-side runtime.
-- **Prefect integration:** Cloud authentication and deployment registration are verified. The latest source install step completed, but the script-based flow loader still could not import the package; merge and deploy the new `src/` path bootstrap, then verify flow execution, Supabase persistence, and run logging.
+- **Prefect integration:** Cloud authentication, deployment registration, and the `src/` path bootstrap fix (merged in PR #5) are deployed to `main`; scheduled flow execution, Supabase persistence, and run logging still need verification.
 - **Streamlit:** The app and public read migration are implemented; hosted app configuration and live dashboard reads remain unverified.
 - **Artifact version:** `v001` is an earlier run and has inconsistent purge-boundary metadata. `v002` is the reported artifact; the receiving team should retain or exclude v001 deliberately and avoid selecting it as active.
 - **Generated training data:** Confirm repository/data-retention policy permits committing the 90-day public-source CSV. It supports reproducibility, but a deployment may instead fetch from the source or a governed data store.
