@@ -22,7 +22,7 @@ deployments:
       data_path: data/training/pm25_hourly.csv
       artifact_dir: artifacts/models/pm25_linear/pm25_linear_v002
     work_pool:
-      name: pm25-process
+      name: pm25-managed
       work_queue_name: default
       job_variables: {}
     schedules:
@@ -42,7 +42,7 @@ deployments:
     parameters:
       artifact_dir: artifacts/models/pm25_linear/pm25_linear_v002
     work_pool:
-      name: pm25-process
+      name: pm25-managed
       work_queue_name: default
       job_variables: {}
     schedules:
