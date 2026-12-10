@@ -9,12 +9,12 @@ _SRC_ROOT = str(Path(__file__).resolve().parents[1])
 if _SRC_ROOT not in sys.path:
     sys.path.insert(0, _SRC_ROOT)
 
-from prefect import flow, get_run_logger  # noqa: E402
+from prefect import flow, get_run_logger
 
-from pm25_forecast.dataops import build_dataops_report  # noqa: E402
-from pm25_forecast.predict import predict_and_persist  # noqa: E402
-from pm25_forecast.settings import PROJECT_ROOT  # noqa: E402
-from pm25_forecast.train import run_training  # noqa: E402
+from pm25_forecast.dataops import build_dataops_report
+from pm25_forecast.predict import predict_and_persist
+from pm25_forecast.settings import PROJECT_ROOT
+from pm25_forecast.train import run_training
 
 
 @flow(name="pm25-dataops-preprocessing-eda", log_prints=True)
