@@ -16,6 +16,7 @@ dependencies = [
     "requests>=2.34.2",
     "ruff>=0.17.6",
     "scikit-learn>=1.9.1",
+    "streamlit>=1.46.0",
     "supabase>=2.34.1",
 ]
 
