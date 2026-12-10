@@ -1,13 +1,20 @@
 """Prefect orchestration entry points for training and prediction."""
 import json
 from pathlib import Path
+import sys
 
-from prefect import flow, get_run_logger
+# Prefect loads entrypoints as scripts, which may omit the repository's src/ directory
+# from sys.path even after the deployment pull step installs the editable project.
+_SRC_ROOT = str(Path(__file__).resolve().parents[1])
+if _SRC_ROOT not in sys.path:
+    sys.path.insert(0, _SRC_ROOT)
 
-from pm25_forecast.dataops import build_dataops_report
-from pm25_forecast.predict import predict_and_persist
-from pm25_forecast.settings import PROJECT_ROOT
-from pm25_forecast.train import run_training
+from prefect import flow, get_run_logger  # noqa: E402
+
+from pm25_forecast.dataops import build_dataops_report  # noqa: E402
+from pm25_forecast.predict import predict_and_persist  # noqa: E402
+from pm25_forecast.settings import PROJECT_ROOT  # noqa: E402
+from pm25_forecast.train import run_training  # noqa: E402
 
 
 @flow(name="pm25-dataops-preprocessing-eda", log_prints=True)

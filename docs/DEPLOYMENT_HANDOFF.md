@@ -2,7 +2,7 @@
 
 **Updated:** 2026-12-10
 **Branch reviewed:** `codex/cloud-deployment-scaffolding`
-**Scope:** Cloud setup is in progress. The Supabase schema and dashboard read access are live, Prefect workspace and managed work pool have been created, and deployment credentials are stored in GitHub and Prefect. Main-branch deployments are registered, but the first scheduled runs found a missing source-package install. A fix is prepared to install the repository package and pinned dependencies before flow import. Streamlit hosting is waiting for GitHub repository-admin access.
+**Scope:** Cloud setup is in progress. The Supabase schema and dashboard read access are live, Prefect workspace and managed work pool have been created, and deployment credentials are stored in GitHub and Prefect. Main-branch deployment succeeded, including the package install pull step, but new scheduled runs still fail to import `pm25_forecast`. A source-path bootstrap fix is prepared for Prefect's script-based flow loader. Streamlit hosting is blocked because the signed-in Streamlit account does not have GitHub admin access to this repository.
 
 ## 1. Project overview
 
@@ -54,14 +54,14 @@ The existing test suite was run during this handoff review: **13 tests passed**.
 
 - A downloader for Open-Meteo historical PM2.5 is present. The checked-in snapshot was obtained from the public endpoint during implementation, but this handoff did not make a new external request.
 - The Supabase base migration and dashboard read-access migration are applied to the active project; three location rows, model registration, 72 forecast rows, RLS, and exposed `pm25` Data API schema were verified.
-- Prefect workspace `PM2.5 Air Quality Prediction/default` and Serverless pool `pm25-managed` exist. Deployments and schedules were registered; initial scheduled runs crashed because `pm25_forecast` was not installed in the Serverless runtime. The deployment fix installs the package and pinned dependencies before import; a successful follow-up run remains to be verified.
+- Prefect workspace `PM2.5 Air Quality Prediction/default` and Serverless pool `pm25-managed` exist. Deployments and schedules were registered; initial runs crashed because `pm25_forecast` was not installed in the Serverless runtime. The deployment now installs the project and pinned dependencies, but Prefect's script-based loader still cannot resolve the package; the flow entrypoint now adds `src/` to `sys.path`. A successful follow-up run remains to be verified.
 
 ### Not implemented or awaiting deployment
 
 - Streamlit dashboard source (`app.py`) is implemented; Streamlit hosting and remote data access are unverified.
 - Production ingestion/backfill flows that persist Open-Meteo data to Supabase.
 - Supabase-backed training-data retrieval.
-- Prefect deployment definitions and GitHub Actions deployment workflow are prepared. The definitions target the existing `pm25-managed` Serverless pool. GitHub Actions deployment ran successfully, but Prefect runs crashed on package import; the follow-up runtime install fix is pending merge and redeployment.
+- Prefect deployment definitions and GitHub Actions deployment workflow are prepared. The definitions target the existing `pm25-managed` Serverless pool. GitHub Actions deployment ran successfully after PR #3 merged, including the project install pull step, but scheduled runs continued crashing at flow import. The source-path bootstrap fix is now pending PR review and redeployment.
 - The dashboard read-access migration is applied and the `pm25` schema is exposed through the Data API with RLS and read-only policies.
 - Automated remote prediction persistence is not enabled; one seed forecast run was inserted and verified.
 - Cloud secret-store integration and production runtime configuration.
@@ -244,7 +244,7 @@ The source values are Open-Meteo CAMS grid estimates, not regulatory monitoring 
 - **Data semantics:** Air Quality API history is modeled CAMS data; historic values are not verified as contemporaneously available observations.
 - **Supabase integration:** RLS, schema exposure, seed rows, model registration, and 72 forecast rows were verified in the connected project. Automated tests still use a fake client; repeat-run idempotency and production-like failure behavior need acceptance checks.
 - **Supabase security:** RLS is enabled on the three exposed `pm25` tables with read-only anon/authenticated policies. Keep `SUPABASE_SERVICE_ROLE_KEY` only in the Prefect server-side runtime.
-- **Prefect integration:** Cloud authentication and deployment registration are verified. Initial scheduled runs failed at flow import because the repository package was missing from Python's environment; after the pull-step install fix, verify flow execution, Supabase persistence, and run logging.
+- **Prefect integration:** Cloud authentication and deployment registration are verified. The latest source install step completed, but the script-based flow loader still could not import the package; merge and deploy the new `src/` path bootstrap, then verify flow execution, Supabase persistence, and run logging.
 - **Streamlit:** The app and public read migration are implemented; hosted app configuration and live dashboard reads remain unverified.
 - **Artifact version:** `v001` is an earlier run and has inconsistent purge-boundary metadata. `v002` is the reported artifact; the receiving team should retain or exclude v001 deliberately and avoid selecting it as active.
 - **Generated training data:** Confirm repository/data-retention policy permits committing the 90-day public-source CSV. It supports reproducibility, but a deployment may instead fetch from the source or a governed data store.
