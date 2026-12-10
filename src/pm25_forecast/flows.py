@@ -1,11 +1,32 @@
 """Prefect orchestration entry points for training and prediction."""
+import json
 from pathlib import Path
 
 from prefect import flow, get_run_logger
 
+from pm25_forecast.dataops import build_dataops_report
 from pm25_forecast.predict import predict_and_persist
 from pm25_forecast.settings import PROJECT_ROOT
 from pm25_forecast.train import run_training
+
+
+@flow(name="pm25-dataops-preprocessing-eda", log_prints=True)
+def dataops_monitoring_flow(
+    data_path: str = "data/training/pm25_hourly.csv",
+    artifact_dir: str = "artifacts/models/pm25_linear/pm25_linear_v002",
+):
+    logger = get_run_logger()
+    logger.info("Starting PM2.5 preprocessing and EDA run")
+    report = build_dataops_report(Path(data_path), Path(artifact_dir))
+    logger.info(
+        "Validated %d rows across %d locations; missing values: %d",
+        report["row_count"],
+        report["location_count"],
+        sum(report["missing_by_column"].values()),
+    )
+    logger.info("EDA_REPORT=%s", json.dumps(report, separators=(",", ":")))
+    logger.info("Completed PM2.5 preprocessing and EDA run")
+    return report
 
 
 @flow(name="pm25-model-training", log_prints=True)
@@ -17,7 +38,7 @@ def model_training_flow():
 
 
 @flow(name="pm25-prediction", log_prints=True)
-def pm25_prediction_flow(artifact_dir: str):
+def pm25_prediction_flow(artifact_dir: str = "artifacts/models/pm25_linear/pm25_linear_v002"):
     logger = get_run_logger()
     model_path = Path(artifact_dir)
     if not model_path.is_absolute():

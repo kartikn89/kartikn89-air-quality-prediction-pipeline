@@ -42,6 +42,16 @@ uv run python -m pm25_forecast.predict --artifact-dir $latest.FullName
 
 The prediction writer preserves each run as a vintage, includes issue/target timestamps, horizon, model version and feature snapshot, and uses the Supabase `service_role` key only in this server-side process. Without Supabase credentials and the migration, local predictions still work but remote persistence cannot complete.
 
+## Dashboard and cloud deployment
+
+The project contract is hourly PM2.5 predictions for the next 24 hours (horizons 1–24) for Mumbai, Thane and Panvel. `app.py` is a Streamlit dashboard that reads the latest prediction run from Supabase using the read-only `SUPABASE_ANON_KEY`. Run it locally with `uv run streamlit run app.py` after configuring `SUPABASE_URL` and `SUPABASE_ANON_KEY` in `.env`.
+
+`prefect.yaml` defines two deployments: a DataOps preprocessing/EDA run every two minutes and a daily next-24-hour prediction at 06:00 Asia/Kolkata. The forecast cadence does not change its hourly horizons 1–24. The DataOps flow validates the checked-in snapshot, computes summary/correlation/binning/encoding and coefficient-importance diagnostics, and publishes its run report in Prefect logs.
+
+The Supabase base schema is applied to the connected project and `pm25_linear_v002` is registered. The dashboard read migration remains pending confirmation because it grants public read access to forecast/model tables. GitHub Actions runs Ruff on pull requests and deploys the Prefect definitions on pushes to `main`. Before enabling the workflows, create a Prefect Cloud `process` work pool named `pm25-process`, clone the repo onto a worker host, run `uv sync --locked`, then start `uv run prefect worker start --pool pm25-process`. Add repository secrets `PREFECT_API_URL` and `PREFECT_API_KEY`; configure `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` as environment variables for the worker.
+
+For Streamlit Community Cloud, deploy `app.py` from the repository root and add `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `PREFECT_API_URL`, and a read-scoped `PREFECT_API_KEY` as app secrets. The dashboard displays forecast rows plus Prefect API flow, deployment, run, schedule, EDA, and log details. See `docs/ASSIGNMENT_API_VALIDATION.md` for API check instructions and required screenshots. The dashboard is for demonstration: the documented model underperforms the persistence baseline and must not be treated as a validated air-quality service. See `docs/DEPLOYMENT_HANDOFF.md` for setup and acceptance details.
+
 Prefect entry points are `pm25_forecast.flows.model_training_flow` and `pm25_forecast.flows.pm25_prediction_flow`. Trigger them locally with:
 
 ```powershell
@@ -50,7 +60,7 @@ $latest = Get-ChildItem artifacts\models\pm25_linear -Directory | Sort-Object Na
 uv run python -c "from pm25_forecast.flows import pm25_prediction_flow; pm25_prediction_flow(r'$($latest.FullName)')"
 ```
 
-The repository previously contained no Prefect flows; these are local callable flows, not deployed schedules or a configured worker. Dashboard-only packages (Streamlit, Plotly, Folium) and alternate database drivers (SQLAlchemy, psycopg2) are not direct dependencies because no dashboard is in this phase and persistence uses the Supabase SDK. PyArrow is not needed for the CSV source snapshot.
+The repository contains local callable Prefect flows plus the deployment definition described below; a running Cloud worker is still required. Streamlit is a direct dependency for the dashboard. PyArrow is not needed for the CSV source snapshot.
 
 ## Tests and lint
 
