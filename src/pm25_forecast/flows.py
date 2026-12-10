@@ -51,7 +51,7 @@ def pm25_prediction_flow(artifact_dir: str = "artifacts/models/pm25_linear/pm25_
     if not model_path.is_absolute():
         model_path = PROJECT_ROOT / model_path
     try:
-        from prefect import get_run_context
+        from prefect.context import get_run_context
         run_context = get_run_context()
         prefect_flow_run_id = str(run_context.flow_run.id)
     except RuntimeError:

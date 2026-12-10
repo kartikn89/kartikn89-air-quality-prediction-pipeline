@@ -79,7 +79,12 @@ def load_prefect_snapshot() -> dict:
                 str(flow.id) for flow in flows if flow.name == "pm25-dataops-preprocessing-eda"
             }
             dataops_runs = [run for run in runs if str(run.flow_id) in dataops_flow_ids]
-            latest_dataops_run = dataops_runs[0] if dataops_runs else None
+            started_dataops_runs = [run for run in dataops_runs if run.start_time is not None]
+            latest_dataops_run = (
+                started_dataops_runs[0]
+                if started_dataops_runs
+                else (dataops_runs[0] if dataops_runs else None)
+            )
             logs = []
             report = None
             if latest_dataops_run:
